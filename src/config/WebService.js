@@ -19,15 +19,15 @@ export const NINJA_API_KEY = 'cCmYN5pwoDwuQyDKJRH98w==bw8PED6utKjfvPyp';
 export const CHAT_APP_BASE_URL =
   'https://stage-rxlifechallenge-chatserver.devrims.co';
 
-export const BASE_URL_WITHOUT_API =
-  'https://stage-rxlifechallenge-strapi.devrims.co';
+// export const BASE_URL_WITHOUT_API =
+//   'https://stage-rxlifechallenge-strapi.devrims.co';
 
 // PRODUCTION URLS
 
 // export const CHAT_APP_BASE_URL =
 //   'https://rxlifechallenge-chatserver.devrims.co';
 
-// export const BASE_URL_WITHOUT_API = 'https://rxlifechallenge-strapi.devrims.co';
+export const BASE_URL_WITHOUT_API = 'https://rxlifechallenge-strapi.devrims.co';
 
 export const BASE_URL = `${BASE_URL_WITHOUT_API}/api`;
 

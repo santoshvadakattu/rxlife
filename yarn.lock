@@ -7429,10 +7429,10 @@ react-native-health@^1.18.0:
   dependencies:
     "@expo/config-plugins" "^7.2.2"
 
-react-native-image-crop-picker@^0.40.0:
-  version "0.40.1"
-  resolved "https://registry.npmjs.org/react-native-image-crop-picker/-/react-native-image-crop-picker-0.40.1.tgz"
-  integrity sha512-rs7W4jrisOiQtRip5WG0N4bxhT1hr5TWSA8Mo2OrlZgIhvTU9gdIw63hKw35rbwzVAzDkPXOBsR3ZolsTBxqww==
+react-native-image-crop-picker@^0.40.3:
+  version "0.40.3"
+  resolved "https://registry.npmjs.org/react-native-image-crop-picker/-/react-native-image-crop-picker-0.40.3.tgz"
+  integrity sha512-45PKcTnsnLS+E36YwoXutllQdRSOuOsMN0IRcAcwsFXOuAQIOtugXlAuGGL28JHKb/ATaSSPvqCSrdG65Jv3GA==
 
 react-native-iphone-x-helper@^1.0.3, react-native-iphone-x-helper@^1.3.1, react-native-iphone-x-helper@1.3.1:
   version "1.3.1"
